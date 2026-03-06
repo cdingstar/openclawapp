@@ -1,0 +1,315 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.OpenClawApp-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/sources",
+      "importPath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/BuildInfo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/OpenClawApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ServiceManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/WebView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "OpenClawApp",
+      "moduleOutputPath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/Modules/OpenClawApp.swiftmodule",
+      "objects" : [
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/BuildInfo.swift.o",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.swift.o",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.swift.o",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.swift.o",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "OpenClawApp_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "openclawapp"
+      ],
+      "outputFileMapPath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/BuildInfo.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/Modules/OpenClawApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/BuildInfo.swift",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ContentView.swift",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/OpenClawApp.swift",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ServiceManager.swift",
+        "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/WebView.swift"
+      ],
+      "tempsPath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "OpenClawApp" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "OpenClawApp",
+      "-package-name",
+      "openclawapp",
+      "-c",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/BuildInfo.swift",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ContentView.swift",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/OpenClawApp.swift",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ServiceManager.swift",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/WebView.swift",
+      "-I",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "OpenClawApp_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "openclawapp",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "OpenClawApp" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp-entitlement.plist"
+    },
+    "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/BuildInfo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/OpenClawApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ServiceManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/WebView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/sources"
+    },
+    "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/BuildInfo.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/OpenClawApp.product/Objects.LinkFileList"
+    },
+    "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open:*)",
+      "Bash(swift build:*)",
+      "Bash(pgrep:*)",
+      "Bash(/Users/cding/Library/pnpm/openclaw daemon:*)"
+    ]
+  }
+}

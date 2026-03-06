@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/master.swiftdeps"
+  },
+  "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ContentView.swift": {
+    "dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.d",
+    "object": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ContentView.dia"
+  },
+  "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/OpenClawApp.swift": {
+    "dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.d",
+    "object": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.swift.o",
+    "swiftmodule": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.swiftdeps",
+    "diagnostics": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/OpenClawApp.dia"
+  },
+  "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/ServiceManager.swift": {
+    "dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.d",
+    "object": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.swift.o",
+    "swiftmodule": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.swiftdeps",
+    "diagnostics": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/ServiceManager.dia"
+  },
+  "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/Sources/OpenClawApp/WebView.swift": {
+    "dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.d",
+    "object": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.swift.o",
+    "swiftmodule": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/WebView~partial.swiftmodule",
+    "swift-dependencies": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.swiftdeps",
+    "diagnostics": "/Users/cding/iCloud云盘（归档）/Documents/Cding的文档/cding的材料/HOUQI/OpenClawApp/.build/index-build/arm64-apple-macosx/debug/OpenClawApp.build/WebView.dia"
+  }
+}
